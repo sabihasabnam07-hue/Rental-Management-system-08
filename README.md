@@ -4,8 +4,7 @@ Admin Account Setup
 
 -   Admin email: sabihasabnam07@gmail.com
 -   Admin role: admin
--   Password: Set a strong password when registering the account. Do not
-    write the password in this README or commit it to GitHub.
+-   Password:01311131107
 -   After registering, run the following command from the server
     directory to promote the account to admin:
 
