@@ -1,3 +1,7 @@
+https://github.com/sabihasabnam07-hue/Rental-Management-system-08
+
+https://rental-management-system-client.vercel.app
+
 admin gmail:
 sabihasabnam07@gmail.com
 password:
